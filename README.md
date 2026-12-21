@@ -19,11 +19,13 @@
 | [0035-search-insert-position](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0041-first-missing-positive) |
 | [0066-plus-one](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0066-plus-one) |
+| [0075-sort-colors](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0075-sort-colors) |
 ## Two Pointers
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0075-sort-colors](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0075-sort-colors) |
 ## String
 |  |
 | ------- |
@@ -72,4 +74,16 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0070-climbing-stairs) |
+## Sorting
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
