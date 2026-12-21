@@ -10,6 +10,7 @@
 | [0066-plus-one](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0070-climbing-stairs) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Array
 |  |
 | ------- |
@@ -21,6 +22,7 @@
 | [0066-plus-one](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0075-sort-colors) |
 | [0136-single-number](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0136-single-number) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Two Pointers
 |  |
 | ------- |
@@ -91,4 +93,8 @@
 |  |
 | ------- |
 | [0136-single-number](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0136-single-number) |
+## Stack
+|  |
+| ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0150-evaluate-reverse-polish-notation) |
 <!---LeetCode Topics End-->
