@@ -13,6 +13,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0035-search-insert-position) |
+| [0041-first-missing-positive](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0041-first-missing-positive) |
 ## Two Pointers
 |  |
 | ------- |
@@ -44,4 +45,8 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0035-search-insert-position) |
+## Hash Table
+|  |
+| ------- |
+| [0041-first-missing-positive](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0041-first-missing-positive) |
 <!---LeetCode Topics End-->
