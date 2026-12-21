@@ -6,6 +6,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0009-palindrome-number) |
+| [0050-powx-n](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0050-powx-n) |
 ## Array
 |  |
 | ------- |
@@ -49,4 +50,8 @@
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0041-first-missing-positive) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
