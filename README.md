@@ -10,6 +10,7 @@
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0027-remove-element) |
+| [0033-search-in-rotated-sorted-array](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0033-search-in-rotated-sorted-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -35,4 +36,8 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Binary Search
+|  |
+| ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0033-search-in-rotated-sorted-array) |
 <!---LeetCode Topics End-->
