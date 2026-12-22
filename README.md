@@ -51,6 +51,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0058-length-of-last-word) |
 | [0168-excel-sheet-column-title](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0168-excel-sheet-column-title) |
+| [0383-ransom-note](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0383-ransom-note) |
 ## String Matching
 |  |
 | ------- |
@@ -85,6 +86,7 @@
 | [0202-happy-number](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0349-intersection-of-two-arrays) |
+| [0383-ransom-note](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0383-ransom-note) |
 ## Recursion
 |  |
 | ------- |
@@ -141,6 +143,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0169-majority-element) |
+| [0383-ransom-note](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0383-ransom-note) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
