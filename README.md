@@ -35,6 +35,7 @@
 | [0169-majority-element](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0349-intersection-of-two-arrays) |
 ## Two Pointers
 |  |
 | ------- |
@@ -43,6 +44,7 @@
 | [0075-sort-colors](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0075-sort-colors) |
 | [0202-happy-number](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0349-intersection-of-two-arrays) |
 ## String
 |  |
 | ------- |
@@ -74,6 +76,7 @@
 | [0069-sqrtx](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0162-find-peak-element) |
+| [0349-intersection-of-two-arrays](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0349-intersection-of-two-arrays) |
 ## Hash Table
 |  |
 | ------- |
@@ -81,6 +84,7 @@
 | [0169-majority-element](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0349-intersection-of-two-arrays) |
 ## Recursion
 |  |
 | ------- |
@@ -106,6 +110,7 @@
 | [0075-sort-colors](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0349-intersection-of-two-arrays) |
 ## Quicksort
 |  |
 | ------- |
