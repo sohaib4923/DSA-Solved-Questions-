@@ -15,6 +15,7 @@
 | [0202-happy-number](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0258-add-digits) |
+| [0292-nim-game](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0292-nim-game) |
 ## Array
 |  |
 | ------- |
@@ -146,4 +147,24 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0258-add-digits) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
