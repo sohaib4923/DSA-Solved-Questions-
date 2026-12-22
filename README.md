@@ -18,6 +18,7 @@
 | [0292-nim-game](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0342-power-of-four) |
+| [0412-fizz-buzz](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0412-fizz-buzz) |
 ## Array
 |  |
 | ------- |
@@ -52,6 +53,7 @@
 | [0058-length-of-last-word](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0058-length-of-last-word) |
 | [0168-excel-sheet-column-title](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0168-excel-sheet-column-title) |
 | [0383-ransom-note](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0383-ransom-note) |
+| [0412-fizz-buzz](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0412-fizz-buzz) |
 ## String Matching
 |  |
 | ------- |
@@ -156,6 +158,7 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0258-add-digits) |
+| [0412-fizz-buzz](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0412-fizz-buzz) |
 ## Number Theory
 |  |
 | ------- |
