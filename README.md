@@ -28,6 +28,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0217-contains-duplicate) |
 ## Two Pointers
 |  |
 | ------- |
@@ -72,6 +73,7 @@
 | [0041-first-missing-positive](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0041-first-missing-positive) |
 | [0169-majority-element](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0202-happy-number) |
+| [0217-contains-duplicate](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0217-contains-duplicate) |
 ## Recursion
 |  |
 | ------- |
@@ -93,6 +95,7 @@
 | ------- |
 | [0075-sort-colors](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0217-contains-duplicate) |
 ## Quicksort
 |  |
 | ------- |
