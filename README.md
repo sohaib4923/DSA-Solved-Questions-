@@ -102,6 +102,7 @@
 |  |
 | ------- |
 | [0136-single-number](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0136-single-number) |
+| [0190-reverse-bits](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0190-reverse-bits) |
 ## Stack
 |  |
 | ------- |
@@ -110,6 +111,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0169-majority-element) |
+| [0190-reverse-bits](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0190-reverse-bits) |
 ## Counting
 |  |
 | ------- |
