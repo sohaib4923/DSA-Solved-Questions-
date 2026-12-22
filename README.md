@@ -17,6 +17,7 @@
 | [0258-add-digits](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0342-power-of-four) |
 ## Array
 |  |
 | ------- |
@@ -86,6 +87,7 @@
 | [0050-powx-n](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0342-power-of-four) |
 ## Newton's Method
 |  |
 | ------- |
@@ -119,6 +121,7 @@
 | [0190-reverse-bits](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0231-power-of-two) |
+| [0342-power-of-four](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0342-power-of-four) |
 ## Stack
 |  |
 | ------- |
