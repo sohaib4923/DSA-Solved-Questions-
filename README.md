@@ -12,6 +12,7 @@
 | [0070-climbing-stairs](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0168-excel-sheet-column-title](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0168-excel-sheet-column-title) |
+| [0202-happy-number](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0202-happy-number) |
 ## Array
 |  |
 | ------- |
@@ -33,6 +34,7 @@
 | [0027-remove-element](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0075-sort-colors](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0075-sort-colors) |
+| [0202-happy-number](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0202-happy-number) |
 ## String
 |  |
 | ------- |
@@ -69,6 +71,7 @@
 | ------- |
 | [0041-first-missing-positive](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0041-first-missing-positive) |
 | [0169-majority-element](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0202-happy-number) |
 ## Recursion
 |  |
 | ------- |
@@ -122,4 +125,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0169-majority-element) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
