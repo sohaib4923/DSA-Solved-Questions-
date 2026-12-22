@@ -11,6 +11,7 @@
 | [0069-sqrtx](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0168-excel-sheet-column-title](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0168-excel-sheet-column-title) |
 ## Array
 |  |
 | ------- |
@@ -36,6 +37,7 @@
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0058-length-of-last-word) |
+| [0168-excel-sheet-column-title](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0168-excel-sheet-column-title) |
 ## String Matching
 |  |
 | ------- |
