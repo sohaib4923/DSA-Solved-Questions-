@@ -35,6 +35,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0169-majority-element) |
+| [0179-largest-number](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0349-intersection-of-two-arrays) |
@@ -54,6 +55,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0058-length-of-last-word) |
 | [0168-excel-sheet-column-title](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0168-excel-sheet-column-title) |
+| [0179-largest-number](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0179-largest-number) |
 | [0383-ransom-note](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0383-ransom-note) |
 | [0412-fizz-buzz](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0415-add-strings) |
@@ -116,6 +118,7 @@
 | ------- |
 | [0075-sort-colors](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0169-majority-element) |
+| [0179-largest-number](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0414-third-maximum-number) |
@@ -188,4 +191,8 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0292-nim-game) |
+## Greedy
+|  |
+| ------- |
+| [0179-largest-number](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0179-largest-number) |
 <!---LeetCode Topics End-->
