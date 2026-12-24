@@ -20,6 +20,7 @@
 | [0342-power-of-four](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0415-add-strings) |
+| [4061-minimum-queen-moves-to-reach-target](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Array
 |  |
 | ------- |
@@ -40,6 +41,7 @@
 | [0283-move-zeroes](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0414-third-maximum-number) |
+| [4061-minimum-queen-moves-to-reach-target](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Two Pointers
 |  |
 | ------- |
