@@ -100,6 +100,7 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0050-powx-n) |
+| [0203-remove-linked-list-elements](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0203-remove-linked-list-elements) |
 | [0231-power-of-two](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0342-power-of-four) |
@@ -197,4 +198,8 @@
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0179-largest-number) |
+## Linked List
+|  |
+| ------- |
+| [0203-remove-linked-list-elements](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0203-remove-linked-list-elements) |
 <!---LeetCode Topics End-->
