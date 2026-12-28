@@ -20,6 +20,7 @@
 | [0342-power-of-four](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0415-add-strings) |
+| [0441-arranging-coins](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0441-arranging-coins) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Array
 |  |
@@ -87,6 +88,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0162-find-peak-element) |
 | [0349-intersection-of-two-arrays](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0349-intersection-of-two-arrays) |
+| [0441-arranging-coins](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0441-arranging-coins) |
 ## Hash Table
 |  |
 | ------- |
