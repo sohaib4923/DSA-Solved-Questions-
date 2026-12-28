@@ -21,6 +21,7 @@
 | [0412-fizz-buzz](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0441-arranging-coins) |
+| [0989-add-to-array-form-of-integer](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0989-add-to-array-form-of-integer) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Array
 |  |
@@ -42,6 +43,7 @@
 | [0283-move-zeroes](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0414-third-maximum-number) |
+| [0989-add-to-array-form-of-integer](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0989-add-to-array-form-of-integer) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Two Pointers
 |  |
