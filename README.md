@@ -23,6 +23,7 @@
 | [0441-arranging-coins](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0441-arranging-coins) |
 | [0989-add-to-array-form-of-integer](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0989-add-to-array-form-of-integer) |
 | [1025-divisor-game](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/1025-divisor-game) |
+| [1137-n-th-tribonacci-number](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/1137-n-th-tribonacci-number) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Array
 |  |
@@ -118,10 +119,12 @@
 | ------- |
 | [0070-climbing-stairs](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0070-climbing-stairs) |
 | [1025-divisor-game](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/1025-divisor-game) |
+| [1137-n-th-tribonacci-number](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/1137-n-th-tribonacci-number) |
 ## Memoization
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0070-climbing-stairs) |
+| [1137-n-th-tribonacci-number](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/1137-n-th-tribonacci-number) |
 ## Sorting
 |  |
 | ------- |
