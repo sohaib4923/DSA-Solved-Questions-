@@ -22,6 +22,7 @@
 | [0415-add-strings](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0441-arranging-coins) |
 | [0989-add-to-array-form-of-integer](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0989-add-to-array-form-of-integer) |
+| [1025-divisor-game](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/1025-divisor-game) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Array
 |  |
@@ -116,6 +117,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0070-climbing-stairs) |
+| [1025-divisor-game](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/1025-divisor-game) |
 ## Memoization
 |  |
 | ------- |
@@ -182,6 +184,7 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/1025-divisor-game) |
 ## Minimax
 |  |
 | ------- |
@@ -190,6 +193,7 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/1025-divisor-game) |
 ## Nim Game
 |  |
 | ------- |
@@ -198,6 +202,7 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/sohaib4923/DSA-Solved-Questions-/tree/master/1025-divisor-game) |
 ## Greedy
 |  |
 | ------- |
